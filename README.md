@@ -1,18 +1,7 @@
 # Open A/B Comparator
 
-A level-matched A/B comparator, in VST3 and CLAP formats, written in Rust with
-[nice-plug](https://codeberg.org/RustAudio/nice-plug).
+Open A/B Comparator's source is now in [open-plugins](https://github.com/hamelatoire-plugins/open-plugins/tree/main/plugins/open-ab-comparator), with the rest of the family. This repository is archived, with the code as it was before the move, and it never had a release.
 
-**Status: skeleton.** The audio passes through, and the level matching is in place, but there is
-no editor yet and the design's open questions are unresolved. See [`docs/design.md`](docs/design.md).
+- **Report a problem:** [open-plugins issues](https://github.com/hamelatoire-plugins/open-plugins/issues)
 
-## Building
-
-```sh
-cargo test --lib
-cargo xtask bundle open_ab_comparator --release
-```
-
-## Licence
-
-GPL-3.0-or-later. See [COPYING](COPYING).
+Licensed under the [GPL-3.0-or-later](COPYING).
